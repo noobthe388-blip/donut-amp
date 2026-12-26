@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "donutamp",
+	"version": "${version}",
+	"name": "Donut AMP",
+	"description": "Donut-themed donation alerts for streamers.",
+	"license": "All Rights Reserved",
+	"icon": "assets/donutamp/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.donutamp.client.DonutAmpClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

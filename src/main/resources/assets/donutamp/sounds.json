@@ -1,0 +1,5 @@
+{
+	"alert_small": { "subtitle": "subtitles.donutamp.alert", "sounds": ["donutamp:small"] },
+	"alert_medium": { "subtitle": "subtitles.donutamp.alert", "sounds": ["donutamp:medium"] },
+	"alert_mega": { "subtitle": "subtitles.donutamp.alert", "sounds": ["donutamp:mega"] }
+}
