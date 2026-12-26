@@ -102,7 +102,7 @@ public class DonutAmpClient implements ClientModInitializer {
 			case FULLSCREEN -> "alert_mega";
 		};
 		SoundEvent sound = SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath(MOD_ID, name));
-		client.getSoundManager().play(SimpleSoundInstance.forUI(sound, 1.0F, (float) cfg.volume));
+		client.getSoundManager().play(SimpleSoundInstance.forUI(net.minecraft.core.Holder.direct(sound), 1.0F, (float) cfg.volume));
 	}
 
 	private LiteralArgumentBuilder<FabricClientCommandSource> commands() {
